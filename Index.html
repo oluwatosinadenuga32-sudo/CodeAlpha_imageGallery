@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Golden Hour Gallery</h1>
+    <p>Twelve scenes from the mountains, the sea and the city. Pick a category or open any picture.</p>
+    <nav class="filters" aria-label="Filter by category">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="mountain">Mountains</button>
+      <button class="filter" data-filter="ocean">Ocean</button>
+      <button class="filter" data-filter="city">City</button>
+    </nav>
+  </header>
+
+  <main>
+    <ul class="grid" id="grid"></ul>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lb-btn close" id="close" aria-label="Close viewer">&times;</button>
+    <button class="lb-btn prev" id="prev" aria-label="Previous image">&#8249;</button>
+    <figure>
+      <img id="lb-img" alt="">
+      <figcaption><span id="lb-title"></span><span id="lb-count"></span></figcaption>
+    </figure>
+    <button class="lb-btn next" id="next" aria-label="Next image">&#8250;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
